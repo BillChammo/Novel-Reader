@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cn.edu.xjtu.novelreader.controller.IndividualController">
+  <Label alignment="CENTER_RIGHT" layoutX="119.0" layoutY="70.0" prefHeight="25.0" prefWidth="74.0" style="-fx-font-size: 20;" text="用户名" />
+  <Label fx:id="userNameLabel" layoutX="226.0" layoutY="70.0" prefHeight="23.0" prefWidth="198.0" style="-fx-font-size: 20;" />
+
+  <Label alignment="CENTER_RIGHT" layoutX="119.0" layoutY="120.0" prefHeight="25.0" prefWidth="74.0" style="-fx-font-size: 20;" text="性别" />
+  <Label fx:id="genderLabel" layoutX="226.0" layoutY="120.0" prefHeight="27.0" prefWidth="86.0" style="-fx-font-size: 20;" />
+
+  <Label alignment="CENTER_RIGHT" layoutX="119.0" layoutY="170.0" prefHeight="25.0" prefWidth="74.0" style="-fx-font-size: 20;" text="年龄" />
+  <Label fx:id="ageLabel" layoutX="226.0" layoutY="170.0" prefHeight="23.0" prefWidth="86.0" style="-fx-font-size: 20;" />
+  <Label layoutX="313.0" layoutY="170.0" prefHeight="27.0" prefWidth="23.0" style="-fx-font-size: 20;" text="岁" textAlignment="CENTER" />
+  <Label alignment="CENTER_RIGHT" layoutX="119.0" layoutY="220.0" prefHeight="25.0" prefWidth="74.0" style="-fx-font-size: 20;" text="身份" />
+  <Label fx:id="roleLabel" layoutX="226.0" layoutY="220.0" prefHeight="27.0" prefWidth="109.0" style="-fx-font-size: 20;" />
+  <Button fx:id="changePasswordButton" layoutX="424.0" layoutY="268.0" mnemonicParsing="false" style="-fx-background-color: white; -fx-border-color: #d1d4d4;" text="修改密码">
+    <font>
+      <Font size="14.0" />
+    </font>
+  </Button>
+  <Button fx:id="editRoleButton" layoutX="424.0" layoutY="218.0" mnemonicParsing="false" style="-fx-background-color: white; -fx-border-color: #d1d4d4;" text="编辑">
+    <font>
+      <Font size="14.0" />
+    </font>
+  </Button>
+  <Label alignment="CENTER_RIGHT" layoutX="119.0" layoutY="270.0" prefHeight="25.0" prefWidth="74.0" style="-fx-font-size: 20;" text="新密码" />
+  <Label alignment="CENTER_RIGHT" layoutX="107.0" layoutY="320.0" prefHeight="27.0" prefWidth="86.0" style="-fx-font-size: 20;" text="确认密码" />
+  <PasswordField fx:id="passwordField" layoutX="214.0" layoutY="269.0" prefHeight="23.0" prefWidth="198.0">
+    <font>
+      <Font size="14.0" />
+    </font>
+  </PasswordField>
+  <PasswordField fx:id="confirmPasswordField" layoutX="213.0" layoutY="319.0" prefHeight="23.0" prefWidth="198.0">
+    <font>
+      <Font size="14.0" />
+    </font>
+  </PasswordField>
+  <Button fx:id="confirmButton" layoutX="424.0" layoutY="317.0" mnemonicParsing="false" style="-fx-background-color: white; -fx-border-color: #d1d4d4;" text="确认">
+    <font>
+      <Font size="14.0" />
+    </font>
+  </Button>
+  <Button fx:id="cancelButton" layoutX="500.0" layoutY="317.0" mnemonicParsing="false" style="-fx-background-color: white; -fx-border-color: #d1d4d4;" text="取消">
+    <font>
+      <Font size="14.0" />
+    </font>
+  </Button>
+
+</AnchorPane>

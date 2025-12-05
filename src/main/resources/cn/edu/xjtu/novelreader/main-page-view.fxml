@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cn.edu.xjtu.novelreader.controller.MainPageController">
+   <top>
+      <AnchorPane prefHeight="40.0" prefWidth="600.0" BorderPane.alignment="CENTER">
+         <Label fx:id="welcomeLabel" layoutX="14.0" layoutY="12.0">
+            <font>
+               <Font size="15.0" />
+            </font>
+         </Label>
+         <Label fx:id="datetimeLabel" alignment="CENTER" layoutX="178.0" layoutY="10.0" minWidth="-Infinity" prefHeight="20.0" prefWidth="243.0">
+            <font>
+               <Font size="15.0" />
+            </font>
+         </Label>
+         <Button fx:id="exitButton" layoutX="503.0" layoutY="6.0" mnemonicParsing="false" style="-fx-background-color: white; -fx-border-color: #d1d4d4;" text="退出登录">
+            <font>
+               <Font size="15.0" />
+            </font>
+         </Button>
+      </AnchorPane>
+   </top>
+   <left>
+      <TreeView fx:id="treeView" onMouseClicked="#treeViewClicked" prefHeight="360.0" prefWidth="98.0" BorderPane.alignment="CENTER" />
+   </left>
+   <center>
+      <AnchorPane fx:id="mainPane" prefHeight="360.0" prefWidth="501.0" BorderPane.alignment="CENTER" />
+   </center>
+</BorderPane>
